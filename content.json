@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "updatedAt": "2026-11-28",
  "categories": [
   {
@@ -197,7 +197,8 @@
    "ax": 28,
    "ay": 72,
    "pro": true,
-   "chapter": 1
+   "chapter": 1,
+   "teaser": "7 shipwreck sets, worth tens of thousands each"
   },
   {
    "id": "pro2",
@@ -210,7 +211,8 @@
    "ax": 78,
    "ay": 52,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "Your best payout for stolen cars"
   },
   {
    "id": "pro3",
@@ -223,7 +225,8 @@
    "ax": 57,
    "ay": 64,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "Which fence pays most for each kind of loot"
   },
   {
    "id": "pro4",
@@ -236,7 +239,8 @@
    "ax": 82,
    "ay": 62,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "Sell loot without driving across the map"
   },
   {
    "id": "b1",
@@ -297,7 +301,8 @@
    "ax": 77,
    "ay": 64,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "22 banks, up to six-figure vaults"
   },
   {
    "id": "pro6",
@@ -310,7 +315,8 @@
    "ax": 73,
    "ay": 47.5,
    "pro": true,
-   "chapter": 2
+   "chapter": 2,
+   "teaser": "8 garages, $4K–$40K: what to buy first"
   },
   {
    "id": "pro7",
@@ -323,7 +329,8 @@
    "ax": 80,
    "ay": 55,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "Never carry marked bills again"
   },
   {
    "id": "d1",
@@ -360,7 +367,8 @@
    "ax": 76,
    "ay": 60,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "Do this before any bank job"
   },
   {
    "id": "pro9",
@@ -373,7 +381,8 @@
    "ax": 83,
    "ay": 50,
    "pro": true,
-   "chapter": 4
+   "chapter": 4,
+   "teaser": "Up to $205K per vault"
   },
   {
    "id": "pro10",
@@ -386,7 +395,8 @@
    "ax": 17,
    "ay": 82.5,
    "pro": true,
-   "chapter": 1
+   "chapter": 1,
+   "teaser": "About $1K–$2K per hideout early on"
   },
   {
    "id": "pro11",
@@ -399,7 +409,8 @@
    "ax": 61,
    "ay": 61,
    "pro": true,
-   "chapter": null
+   "chapter": null,
+   "teaser": "Where to find any store's safe code"
   },
   {
    "id": "d3",
@@ -436,7 +447,8 @@
    "ax": 71,
    "ay": 52,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "Top dollar for hideout product"
   },
   {
    "id": "pro13",
@@ -449,7 +461,8 @@
    "ax": 84,
    "ay": 56,
    "pro": true,
-   "chapter": 3
+   "chapter": 3,
+   "teaser": "The top rate for jewelry"
   },
   {
    "id": "pro14",
@@ -462,7 +475,8 @@
    "ax": 17,
    "ay": 45,
    "pro": true,
-   "chapter": 2
+   "chapter": 2,
+   "teaser": "Check this before you steal a car"
   },
   {
    "id": "pro15",
@@ -475,7 +489,8 @@
    "ax": 81,
    "ay": 47,
    "pro": true,
-   "chapter": 4
+   "chapter": 4,
+   "teaser": "The way into a bank vault"
   },
   {
    "id": "e1",
@@ -487,7 +502,8 @@
    "x": 29,
    "y": 92,
    "description": "Whatever cash you build up in Chapter 1 is gone when the chapter ends. Don't grind for money early. Push the story and save your big money runs for Chapter 2 and later.\n\n🔒 Pro: For Chapter 3 onward, see Randy's wish list ($30K+ a car) and Pilot Pete's $20K air drops.",
-   "chapter": 1
+   "chapter": 1,
+   "added": "2026-11-28"
   },
   {
    "id": "e2",
@@ -499,7 +515,8 @@
    "x": 50,
    "y": 64,
    "description": "See a plane trailing smoke over Grassrivers? Chase it to the wreck. Most crash sites have about $1,000 in product on the ground, plus a flare gun on a nearby body. Rival crews and cops show up within minutes, so grab it and go.\n\n🔒 Pro: Exotic Animals Front ($2,300) and the Vice-Dale warehouse (~$13K plus a $6K card).",
-   "chapter": 1
+   "chapter": 1,
+   "added": "2026-11-28"
   },
   {
    "id": "pro16",
@@ -512,7 +529,9 @@
    "y": 91,
    "pro": true,
    "description": "Do your neighbor Shirley's errand: buy her rum at the Key Lento liquor store. Come back, climb the fence beside the store into the courtyard and clear the yard. The parrot tips you off: about $1,300 is in the vent by the generator. The backroom safe holds about $900 and the register $100, roughly $2,300 total.",
-   "chapter": 1
+   "chapter": 1,
+   "teaser": "About $2,300 in one stop",
+   "added": "2026-11-28"
   },
   {
    "id": "pro17",
@@ -525,7 +544,9 @@
    "y": 89,
    "pro": true,
    "description": "A free-roam warehouse about three miles south of Hamlet, worth roughly $13,000 in cash and product. The office safe holds a rare Leroy Rook card that a pawn shop buys for about $6,000. It's heavily guarded and the cops come fast, so park a quick getaway car outside. Weapons inside: Type 9 SMG by the entrance, Duke 556 rifle near a body, Kalinga 50 pistol in the office.",
-   "chapter": 1
+   "chapter": 1,
+   "teaser": "~$13K, a $6K card and 3 weapons",
+   "added": "2026-11-28"
   },
   {
    "id": "pro18",
@@ -538,7 +559,9 @@
    "y": 90,
    "pro": true,
    "description": "Rundown motel south of Hamlet. Follow the screaming. There's a loose tiger inside. Get past it and the safe holds over $1,000, with about $640 in product on a nearby table. The weapon case has the Laird 350 sniper rifle.",
-   "chapter": 1
+   "chapter": 1,
+   "teaser": "$1K+ safe and a sniper rifle",
+   "added": "2026-11-28"
   },
   {
    "id": "pro19",
@@ -551,7 +574,9 @@
    "y": 70,
    "pro": true,
    "description": "Stop for drivers with broken-down cars anywhere in Leonida. If they tell you to get lost, the car is a front. Check the trunk for a duffel with about $1,280 in product. It's repeatable. Sell at Brian's Lockup, which pays into your mailbox the next day.",
-   "chapter": 1
+   "chapter": 1,
+   "teaser": "~$1,280 a bag, repeatable",
+   "added": "2026-11-28"
   },
   {
    "id": "e3",
@@ -563,7 +588,8 @@
    "x": 72,
    "y": 79,
    "chapter": 3,
-   "description": "Starting early in Chapter 3, any Pay 'n' Spray will buy stolen cars, including ones with Standard Trackers that Moses turns down. A good car fetches about $4,000 or more.\n\n🔒 Pro: Randy's wish list pays $30K to $35K for the right cars."
+   "description": "Starting early in Chapter 3, any Pay 'n' Spray will buy stolen cars, including ones with Standard Trackers that Moses turns down. A good car fetches about $4,000 or more.\n\n🔒 Pro: Randy's wish list pays $30K to $35K for the right cars.",
+   "added": "2026-11-28"
   },
   {
    "id": "e4",
@@ -575,7 +601,8 @@
    "x": 80,
    "y": 86,
    "chapter": 4,
-   "description": "Ultimate Edition owners: a pink-and-blue Shitzu Squalo boat is waiting at a Washington Beach canal dock from Chapter 4. Look under Personal in the map index. It comes with a weapons crate full of explosives.\n\n🔒 Pro: The '95 Grotti Cheetah: where it unlocks in Chapter 5."
+   "description": "Ultimate Edition owners: a pink-and-blue Shitzu Squalo boat is waiting at a Washington Beach canal dock from Chapter 4. Look under Personal in the map index. It comes with a weapons crate full of explosives.\n\n🔒 Pro: The '95 Grotti Cheetah: where it unlocks in Chapter 5.",
+   "added": "2026-11-28"
   },
   {
    "id": "pro20",
@@ -588,7 +615,9 @@
    "y": 77,
    "chapter": 3,
    "pro": true,
-   "description": "After \"Clonin' Keys, Makin' GS\" (stealing the Zorrusso) halfway through Chapter 3, you get the Key Cloner and Randy's list of high-end sports cars (16 to 18, depending on the guide). They roam Vice City. Deliver each in perfect condition for about $30,000 to $35,000, since damage cuts the price. Randy marks some parked ones, and texting him from your phone's Reminders gets you more spots. It's a one-time pot worth over $500,000."
+   "description": "After \"Clonin' Keys, Makin' GS\" (stealing the Zorrusso) halfway through Chapter 3, you get the Key Cloner and Randy's list of high-end sports cars (16 to 18, depending on the guide). They roam Vice City. Deliver each in perfect condition for about $30,000 to $35,000, since damage cuts the price. Randy marks some parked ones, and texting him from your phone's Reminders gets you more spots. It's a one-time pot worth over $500,000.",
+   "teaser": "$30K–$35K a car",
+   "added": "2026-11-28"
   },
   {
    "id": "pro21",
@@ -601,7 +630,9 @@
    "y": 83,
    "chapter": 3,
    "pro": true,
-   "description": "Once \"Yasmani's Jewelry Jobs\" opens early in Chapter 3, each jewelry store robbery pays $10,000 to $25,000. Chain several in a row, and crack the backroom safe before the cops arrive. Sell the haul to Yasmani."
+   "description": "Once \"Yasmani's Jewelry Jobs\" opens early in Chapter 3, each jewelry store robbery pays $10,000 to $25,000. Chain several in a row, and crack the backroom safe before the cops arrive. Sell the haul to Yasmani.",
+   "teaser": "$10K–$25K per store",
+   "added": "2026-11-28"
   },
   {
    "id": "pro22",
@@ -614,7 +645,9 @@
    "y": 46,
    "chapter": 4,
    "pro": true,
-   "description": "Chapter 4 side jobs. Start with \"Passing the Torch\" at Sundown Private Airfield in Leonard County, then fly drops from Wild Hog, Southpoint and Avery Allen & Co. Each run pays $20,000 if all 7 packages land before the deadline (the first job pays less). Stay out of the red circles on your map to keep the police off you."
+   "description": "Chapter 4 side jobs. Start with \"Passing the Torch\" at Sundown Private Airfield in Leonard County, then fly drops from Wild Hog, Southpoint and Avery Allen & Co. Each run pays $20,000 if all 7 packages land before the deadline (the first job pays less). Stay out of the red circles on your map to keep the police off you.",
+   "teaser": "$20K per run",
+   "added": "2026-11-28"
   },
   {
    "id": "pro23",
@@ -627,7 +660,9 @@
    "y": 72,
    "chapter": 5,
    "pro": true,
-   "description": "Ultimate Edition owners: the white '95 Grotti Cheetah with its red retro livery unlocks in Chapter 5 at the Pegassi Residences building, through an Exploration task. It's one of the most-wanted classic cars in the game."
+   "description": "Ultimate Edition owners: the white '95 Grotti Cheetah with its red retro livery unlocks in Chapter 5 at the Pegassi Residences building, through an Exploration task. It's one of the most-wanted classic cars in the game.",
+   "teaser": "Ultimate Edition supercar",
+   "added": "2026-11-28"
   }
  ],
  "checklists": [
