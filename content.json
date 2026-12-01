@@ -1,771 +1,887 @@
 {
- "version": 9,
- "updatedAt": "2026-11-28",
- "categories": [
-  {
-   "id": "collectible",
-   "label": "Collectibles",
-   "color": "#FFC53D",
-   "icon": "★"
-  },
-  {
-   "id": "money",
-   "label": "Money",
-   "color": "#3DFF9A",
-   "icon": "$"
-  },
-  {
-   "id": "mission",
-   "label": "Missions",
-   "color": "#FF2E88",
-   "icon": "!"
-  },
-  {
-   "id": "shop",
-   "label": "Shops",
-   "color": "#19F0D8",
-   "icon": "◆"
-  },
-  {
-   "id": "secret",
-   "label": "Secrets",
-   "color": "#9D6BFF",
-   "icon": "?"
-  }
- ],
- "regions": [
-  {
-   "name": "Vice City",
-   "x": 73,
-   "y": 85,
-   "ax": 74,
-   "ay": 40
-  },
-  {
-   "name": "Leonida Keys",
-   "x": 28,
-   "y": 92,
-   "ax": 30,
-   "ay": 70
-  },
-  {
-   "name": "Grassrivers",
-   "x": 50,
-   "y": 62,
-   "ax": 52,
-   "ay": 31.5
-  },
-  {
-   "name": "Port Gellhorn",
-   "x": 22,
-   "y": 34,
-   "ax": 21,
-   "ay": 34
-  },
-  {
-   "name": "Ambrosia",
-   "x": 37,
-   "y": 42,
-   "ax": 44,
-   "ay": 19
-  },
-  {
-   "name": "Mount Kalaga",
-   "x": 68,
-   "y": 25,
-   "ax": 66,
-   "ay": 10
-  }
- ],
- "pins": [
-  {
-   "id": "k1",
-   "category": "money",
-   "title": "Kenton's dive shop",
-   "description": "Kenton's beach shop on Key Lento, Mariana County. Finish the Chapter 1 story mission \"Island Dreams\" here to unlock treasure diving, one of the best early money makers.\n\n🔒 Pro: Treasure Diving Playbook: all 7 shipwreck sets, each worth tens of thousands, and how to clear them fast.",
-   "region": "Leonida Keys",
-   "x": 30,
-   "y": 90,
-   "ax": 33,
-   "ay": 74,
-   "chapter": 1
-  },
-  {
-   "id": "k2",
-   "category": "collectible",
-   "title": "Treasure dive sites",
-   "description": "After Island Dreams, purple chest icons mark shipwreck dive sites around the Keys. Take Kenton's boat out and dive with scuba gear and a metal detector.\n\n🔒 Pro: Treasure Diving Playbook: all 7 sets, which ones count toward 100%, and pro diving tips.",
-   "region": "Leonida Keys",
-   "x": 34,
-   "y": 95,
-   "ax": 38,
-   "ay": 80,
-   "chapter": 1
-  },
-  {
-   "id": "f1",
-   "category": "money",
-   "title": "Moses: car buyer",
-   "description": "Moses buys stolen cars in Port Gellhorn, Kelly County. Unlocks in Chapter 2. Cars with a tracker won't sell here, so pick older models.\n\n🔒 Pro: Randy's wish list pays $30K+ a car, and \"Moses only takes clean cars\" shows how to check a car before you steal it.",
-   "region": "Port Gellhorn",
-   "x": 24,
-   "y": 30,
-   "ax": 15,
-   "ay": 42,
-   "chapter": 2
-  },
-  {
-   "id": "f2",
-   "category": "money",
-   "title": "Tyrone: fence",
-   "description": "Fence in La Perle, Vice City, from Chapter 3. Pays the most for narcotics.\n\n🔒 Pro: Hideout Drugs to Tyrone: where to get the product he pays top dollar for.",
-   "region": "Vice City",
-   "x": 70,
-   "y": 80,
-   "ax": 70,
-   "ay": 55,
-   "chapter": 3
-  },
-  {
-   "id": "f3",
-   "category": "money",
-   "title": "Yasmani: fence",
-   "description": "Fence in Little Cuba, Vice City, from Chapter 3. Pays the most for jewelry and marked bills.\n\n🔒 Pro: Jewelry store runs pay $10K–$25K each, and Vault Payday is worth up to $205K.",
-   "region": "Vice City",
-   "x": 78,
-   "y": 82,
-   "ax": 86,
-   "ay": 57,
-   "chapter": 3
-  },
-  {
-   "id": "g1",
-   "category": "shop",
-   "title": "Hamlet gun store",
-   "description": "Gun store in Hamlet, Vice-Dale County, on the city's edge. Weapons, ammo and body armor.\n\n🔒 Pro: The Vice-Dale warehouse holds 3 free weapons and about $13K in loot.",
-   "region": "Vice City",
-   "x": 66,
-   "y": 88,
-   "ax": 64,
-   "ay": 62,
-   "chapter": 1
-  },
-  {
-   "id": "g2",
-   "category": "shop",
-   "title": "Pawn & Gun, Port Gellhorn",
-   "description": "Pawn and gun store in Port Gellhorn, Kelly County. Handy before missions up the coast.\n\n🔒 Pro: The Tiger Motel safe also has a free Laird 350 sniper rifle.",
-   "region": "Port Gellhorn",
-   "x": 20,
-   "y": 28,
-   "ax": 19,
-   "ay": 38,
-   "chapter": null
-  },
-  {
-   "id": "m1",
-   "category": "shop",
-   "title": "Rideout Customs",
-   "description": "Vice City mod shop for custom rims, interiors and show-car builds. Ultimate Edition owners only.\n\n🔒 Pro: See the '95 Grotti Cheetah pin for where to get it in Chapter 5.",
-   "region": "Vice City",
-   "x": 72,
-   "y": 86,
-   "ax": 63,
-   "ay": 59,
-   "chapter": 1
-  },
-  {
-   "id": "m2",
-   "category": "shop",
-   "title": "One-Eyed Willie's",
-   "description": "Off-road mod shop at Lake Leonida with hand-painted finishes. Ultimate Edition owners only.\n\n🔒 Pro: Randy's wish list: the high-end cars worth $30K+ each.",
-   "region": "Ambrosia",
-   "x": 40,
-   "y": 40,
-   "ax": 40,
-   "ay": 24,
-   "chapter": 1
-  },
-  {
-   "id": "pro1",
-   "category": "money",
-   "title": "Treasure diving playbook",
-   "description": "Seven shipwreck sets around the Keys, each worth tens of thousands. Five count toward 100%, and all seven complete Underwater Discoveries. Dive in daylight, sweep the detector slowly, surface before oxygen runs out, and sell to Kenton after every set.",
-   "region": "Leonida Keys",
-   "x": 26,
-   "y": 88,
-   "ax": 28,
-   "ay": 72,
-   "pro": true,
-   "chapter": 1,
-   "teaser": "7 shipwreck sets, worth tens of thousands each"
-  },
-  {
-   "id": "pro2",
-   "category": "money",
-   "title": "Randy: high-end cars",
-   "description": "Randy in Balsero, Vice City, buys high-end cars that carry advanced trackers. Unlocks in Chapter 3 after the mission where you steal the Zorrusso for him. Your best payout for stolen cars.",
-   "region": "Vice City",
-   "x": 76,
-   "y": 76,
-   "ax": 78,
-   "ay": 52,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "Your best payout for stolen cars"
-  },
-  {
-   "id": "pro3",
-   "category": "secret",
-   "title": "Fence cheat sheet",
-   "description": "Don't sell everything to one buyer. Narcotics go to Tyrone in La Perle; jewelry and marked bills go to Yasmani in Little Cuba. Early fences in the Keys pay very little, so hold your loot until Chapter 3 if you can.",
-   "region": "Vice City",
-   "x": 68,
-   "y": 84,
-   "ax": 57,
-   "ay": 64,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "Which fence pays most for each kind of loot"
-  },
-  {
-   "id": "pro4",
-   "category": "secret",
-   "title": "Garage drop-off trick",
-   "description": "From Chapter 3, once Yasmani is unlocked, drop stolen goods at your nearest garage and pick which fence buys them. Your partner drives off and sells them for you. No more long drives across the map.",
-   "region": "Vice City",
-   "x": 80,
-   "y": 88,
-   "ax": 82,
-   "ay": 62,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "Sell loot without driving across the map"
-  },
-  {
-   "id": "b1",
-   "category": "shop",
-   "title": "Pay 'n' Spray, Hamlet",
-   "description": "Hot car? Drive in for a respray and the cops lose track of you. Pay 'n' Spray also repairs cars and registers ones you want to keep. 19 shops across Leonida, 5 around Vice City.\n\n🔒 Pro: Randy's wish list: which hot cars are worth $30K+ each instead of a respray.",
-   "region": "Vice City",
-   "x": 64,
-   "y": 86,
-   "ax": 60,
-   "ay": 64.5,
-   "chapter": null
-  },
-  {
-   "id": "b2",
-   "category": "money",
-   "title": "Key Lento bank",
-   "description": "A small bank in the Keys, close to Jason's home. Low payout (about $5K–$20K) but a good first bank job. Bank cash comes out as marked bills, so sell it to a fence.\n\n🔒 Pro: Bank Job Money Route: which of the 22 banks to hit, in what order, up to six-figure vaults.",
-   "region": "Leonida Keys",
-   "x": 32,
-   "y": 92,
-   "ax": 30,
-   "ay": 77,
-   "chapter": 3
-  },
-  {
-   "id": "b3",
-   "category": "shop",
-   "title": "Persistence Road Garage",
-   "description": "Garage in western Bellville, north of Vice City. Buy it through the Vice City Real Estate app once Chapter 2 unlocks it.\n\n🔒 Pro: Garage Buying Order: all 8 garages, their prices, and which to buy first.",
-   "region": "Vice City",
-   "x": 70,
-   "y": 74,
-   "ax": 68,
-   "ay": 46,
-   "chapter": 2
-  },
-  {
-   "id": "b4",
-   "category": "secret",
-   "title": "How to lose the cops",
-   "description": "Break line of sight first: get out of the search cones on your minimap. Then head to a Pay 'n' Spray and respray, or swap cars.\n\n🔒 Pro: Vault Payday: the 4-star getaway plan for a heist worth up to $205K.",
-   "region": "Vice City",
-   "x": 72,
-   "y": 78,
-   "ax": 66,
-   "ay": 50.5,
-   "chapter": null
-  },
-  {
-   "id": "pro5",
-   "category": "money",
-   "title": "Bank job money route",
-   "description": "Leonida has 22 bank jobs: 14 small banks and 8 big vaults. Start small in the Keys, then work up to the big vaults in Ocean Beach and Downtown Vice City, which pay six figures. All bank cash is marked bills, and Yasmani in Little Cuba pays the most for them.",
-   "region": "Vice City",
-   "x": 82,
-   "y": 84,
-   "ax": 77,
-   "ay": 64,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "22 banks, up to six-figure vaults"
-  },
-  {
-   "id": "pro6",
-   "category": "money",
-   "title": "Garage buying order",
-   "description": "Garages are the only property you can buy. From Chapter 2, open the Vice City Real Estate app. There are 8 for sale, from $4K to $40K (about $160K for all). Buy cheap ones first for storage, then a Vice City garage close to the action.",
-   "region": "Vice City",
-   "x": 74,
-   "y": 72,
-   "ax": 73,
-   "ay": 47.5,
-   "pro": true,
-   "chapter": 2,
-   "teaser": "8 garages, $4K–$40K: what to buy first"
-  },
-  {
-   "id": "pro7",
-   "category": "secret",
-   "title": "Bank cash, fast",
-   "description": "Don't drive marked bills around. Once Yasmani is unlocked in Chapter 3, drop the loot at your nearest garage and send it to him. Your partner sells it while you start the next job.",
-   "region": "Vice City",
-   "x": 79,
-   "y": 80,
-   "ax": 80,
-   "ay": 55,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "Never carry marked bills again"
-  },
-  {
-   "id": "d1",
-   "category": "secret",
-   "title": "Jason's cash stash",
-   "description": "Before you unlock the BuckMe bank app, hide cash under the loose floorboards in Jason's bedroom at his Key Lento stilt house. Walk into the bedroom and look for the prompt to inspect the floorboards.\n\n🔒 Pro: Stalled-Car Stash Bags: a repeatable way to refill your stash, about $1,280 a bag.",
-   "region": "Leonida Keys",
-   "x": 27,
-   "y": 93,
-   "ax": 39,
-   "ay": 73.5,
-   "chapter": 1
-  },
-  {
-   "id": "d2",
-   "category": "money",
-   "title": "Don't die holding cash",
-   "description": "Cash in your pocket is gone if you die or get busted. Deposit it in BuckMe (unlocks in Chapter 1) or at an ATM before any risky job. Heads up: Family Savings can't be withdrawn.\n\n🔒 Pro: Bank Cash, Fast: drop marked bills at a garage and your partner sells them for you.",
-   "region": "Vice City",
-   "x": 75,
-   "y": 83,
-   "ax": 74,
-   "ay": 58,
-   "chapter": 1
-  },
-  {
-   "id": "pro8",
-   "category": "secret",
-   "title": "Dye Pack Jammer first",
-   "description": "Don't rob a bank or payday loan store yet. Fences refuse marked bills until you get the Dye Pack Jammer from the Chapter 3 mission Credit Check (Meet Raul's Crew).",
-   "region": "Vice City",
-   "x": 77,
-   "y": 81,
-   "ax": 76,
-   "ay": 60,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "Do this before any bank job"
-  },
-  {
-   "id": "pro9",
-   "category": "money",
-   "title": "Vault payday",
-   "description": "Big bank vaults pay up to about $205,000 in marked bills. They unlock at the end of Chapter 4 through the optional mission \"That's Where The Money Is… (Wait at the Cafe).\" You get 4 wanted stars the moment you start, so escape on a fast motorcycle through traffic, then switch vehicles. Yasmani sells security-van tips for $10,000 once you've robbed 2 Payday Loans for him.",
-   "region": "Vice City",
-   "x": 81,
-   "y": 78,
-   "ax": 83,
-   "ay": 50,
-   "pro": true,
-   "chapter": 4,
-   "teaser": "Up to $205K per vault"
-  },
-  {
-   "id": "pro10",
-   "category": "money",
-   "title": "Gang hideouts",
-   "description": "Yellow hideout icons on your map are gang stash houses (Illegal Operations). Each holds cash, jewelry or drugs, worth about $1,000 to $2,000 early on. Sell drugs and jewelry to a fence.",
-   "region": "Leonida Keys",
-   "x": 31,
-   "y": 93,
-   "ax": 17,
-   "ay": 82.5,
-   "pro": true,
-   "chapter": 1,
-   "teaser": "About $1K–$2K per hideout early on"
-  },
-  {
-   "id": "pro11",
-   "category": "secret",
-   "title": "Crack any store safe",
-   "description": "Safe codes are random every time, so online code lists won't work. Look for a sticky note, papers or a computer screen in the back office, check downed guards, or make staff tell you.",
-   "region": "Vice City",
-   "x": 67,
-   "y": 87,
-   "ax": 61,
-   "ay": 61,
-   "pro": true,
-   "chapter": null,
-   "teaser": "Where to find any store's safe code"
-  },
-  {
-   "id": "d3",
-   "category": "secret",
-   "title": "Red stars aren't safe",
-   "description": "Red stars mean you escaped the chase but you're still inside the police search area. Leave the red zone on your map, change clothes or swap cars, and don't come back to that block until it fades.\n\n🔒 Pro: Follow the Cash Truck In: the timing trick that gets you into a bank vault.",
-   "region": "Vice City",
-   "x": 74,
-   "y": 82,
-   "ax": 67,
-   "ay": 57,
-   "chapter": null
-  },
-  {
-   "id": "d4",
-   "category": "secret",
-   "title": "Sell early, Keys fences close",
-   "description": "Brian and Donnie, the first fences in the Keys, are early-story only and pay very low. Don't stockpile loot for them; Dunk, Tyrone and Yasmani stay open for good.\n\n🔒 Pro: Fence Cheat Sheet: which fence pays the most for each type of loot.",
-   "region": "Leonida Keys",
-   "x": 33,
-   "y": 94,
-   "ax": 35,
-   "ay": 77,
-   "chapter": 1
-  },
-  {
-   "id": "pro12",
-   "category": "money",
-   "title": "Hideout drugs to Tyrone",
-   "description": "Drugs you take from gang hideouts sell best to Tyrone in La Perle (unlocks in Chapter 3), who pays the top rate for narcotics. Early fences pay low for the same bag.",
-   "region": "Vice City",
-   "x": 76,
-   "y": 79,
-   "ax": 71,
-   "ay": 52,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "Top dollar for hideout product"
-  },
-  {
-   "id": "pro13",
-   "category": "money",
-   "title": "Jewelry to Yasmani",
-   "description": "Jewelry store robberies open through Yasmani's jobs in Chapter 3, and Yasmani in Little Cuba pays the top rate for jewelry. Don't sell to the nearest fence.",
-   "region": "Vice City",
-   "x": 80,
-   "y": 82,
-   "ax": 84,
-   "ay": 56,
-   "pro": true,
-   "chapter": 3,
-   "teaser": "The top rate for jewelry"
-  },
-  {
-   "id": "pro14",
-   "category": "secret",
-   "title": "Moses only takes clean cars",
-   "description": "Moses in Port Gellhorn buys stolen cars only if they have no tracker. Scan the car with the WAINK app on your phone before you drive it over.",
-   "region": "Port Gellhorn",
-   "x": 21,
-   "y": 31,
-   "ax": 17,
-   "ay": 45,
-   "pro": true,
-   "chapter": 2,
-   "teaser": "Check this before you steal a car"
-  },
-  {
-   "id": "pro15",
-   "category": "money",
-   "title": "Follow the cash truck in",
-   "description": "Bank vaults only open when a cash truck arrives, so wait for the delivery and enter the vault while it's open. Get the Dye Pack Jammer first (see the Dye Pack pin).",
-   "region": "Vice City",
-   "x": 79,
-   "y": 77,
-   "ax": 81,
-   "ay": 47,
-   "pro": true,
-   "chapter": 4,
-   "teaser": "The way into a bank vault"
-  },
-  {
-   "id": "e1",
-   "category": "secret",
-   "title": "Chapter 1 cash gets wiped",
-   "region": "Leonida Keys",
-   "ax": 36.5,
-   "ay": 75.5,
-   "x": 29,
-   "y": 92,
-   "description": "Whatever cash you build up in Chapter 1 is gone when the chapter ends. Don't grind for money early. Push the story and save your big money runs for Chapter 2 and later.\n\n🔒 Pro: For Chapter 3 onward, see Randy's wish list ($30K+ a car) and Pilot Pete's $20K air drops.",
-   "chapter": 1,
-   "added": "2026-11-28"
-  },
-  {
-   "id": "e2",
-   "category": "money",
-   "title": "Plane crash loot",
-   "region": "Grassrivers",
-   "ax": 50,
-   "ay": 34,
-   "x": 50,
-   "y": 64,
-   "description": "See a plane trailing smoke over Grassrivers? Chase it to the wreck. Most crash sites have about $1,000 in product on the ground, plus a flare gun on a nearby body. Rival crews and cops show up within minutes, so grab it and go.\n\n🔒 Pro: Exotic Animals Front ($2,300) and the Vice-Dale warehouse (~$13K plus a $6K card).",
-   "chapter": 1,
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro16",
-   "category": "money",
-   "title": "Exotic Animals Front stash",
-   "region": "Leonida Keys",
-   "ax": 32,
-   "ay": 75.5,
-   "x": 31,
-   "y": 91,
-   "pro": true,
-   "description": "Do your neighbor Shirley's errand: buy her rum at the Key Lento liquor store. Come back, climb the fence beside the store into the courtyard and clear the yard. The parrot tips you off: about $1,300 is in the vent by the generator. The backroom safe holds about $900 and the register $100, roughly $2,300 total.",
-   "chapter": 1,
-   "teaser": "About $2,300 in one stop",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro17",
-   "category": "money",
-   "title": "Vice-Dale warehouse jackpot",
-   "region": "Vice City",
-   "ax": 58,
-   "ay": 68,
-   "x": 63,
-   "y": 89,
-   "pro": true,
-   "description": "A free-roam warehouse about three miles south of Hamlet, worth roughly $13,000 in cash and product. The office safe holds a rare Leroy Rook card that a pawn shop buys for about $6,000. It's heavily guarded and the cops come fast, so park a quick getaway car outside. Weapons inside: Type 9 SMG by the entrance, Duke 556 rifle near a body, Kalinga 50 pistol in the office.",
-   "chapter": 1,
-   "teaser": "~$13K, a $6K card and 3 weapons",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro18",
-   "category": "money",
-   "title": "Tiger motel safe",
-   "region": "Vice City",
-   "ax": 62,
-   "ay": 67.5,
-   "x": 66,
-   "y": 90,
-   "pro": true,
-   "description": "Rundown motel south of Hamlet. Follow the screaming. There's a loose tiger inside. Get past it and the safe holds over $1,000, with about $640 in product on a nearby table. The weapon case has the Laird 350 sniper rifle.",
-   "chapter": 1,
-   "teaser": "$1K+ safe and a sniper rifle",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro19",
-   "category": "money",
-   "title": "Stalled-car stash bags",
-   "region": "Grassrivers",
-   "ax": 43,
-   "ay": 45,
-   "x": 45,
-   "y": 70,
-   "pro": true,
-   "description": "Stop for drivers with broken-down cars anywhere in Leonida. If they tell you to get lost, the car is a front. Check the trunk for a duffel with about $1,280 in product. It's repeatable. Sell at Brian's Lockup, which pays into your mailbox the next day.",
-   "chapter": 1,
-   "teaser": "~$1,280 a bag, repeatable",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "e3",
-   "category": "money",
-   "title": "Pay 'n' Spray buys tracked cars",
-   "region": "Vice City",
-   "ax": 66,
-   "ay": 53,
-   "x": 72,
-   "y": 79,
-   "chapter": 3,
-   "description": "Starting early in Chapter 3, any Pay 'n' Spray will buy stolen cars, including ones with Standard Trackers that Moses turns down. A good car fetches about $4,000 or more.\n\n🔒 Pro: Randy's wish list pays $30K to $35K for the right cars.",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "e4",
-   "category": "secret",
-   "title": "Squalo speedboat (Ultimate)",
-   "region": "Vice City",
-   "ax": 85,
-   "ay": 62,
-   "x": 80,
-   "y": 86,
-   "chapter": 4,
-   "description": "Ultimate Edition owners: a pink-and-blue Shitzu Squalo boat is waiting at a Washington Beach canal dock from Chapter 4. Look under Personal in the map index. It comes with a weapons crate full of explosives.\n\n🔒 Pro: The '95 Grotti Cheetah: where it unlocks in Chapter 5.",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro20",
-   "category": "money",
-   "title": "Randy's wish list: $30K+ a car",
-   "region": "Vice City",
-   "ax": 75,
-   "ay": 50,
-   "x": 75,
-   "y": 77,
-   "chapter": 3,
-   "pro": true,
-   "description": "After \"Clonin' Keys, Makin' GS\" (stealing the Zorrusso) halfway through Chapter 3, you get the Key Cloner and Randy's list of high-end sports cars (16 to 18, depending on the guide). They roam Vice City. Deliver each in perfect condition for about $30,000 to $35,000, since damage cuts the price. Randy marks some parked ones, and texting him from your phone's Reminders gets you more spots. It's a one-time pot worth over $500,000.",
-   "teaser": "$30K–$35K a car",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro21",
-   "category": "money",
-   "title": "Jewelry store runs: $10K–$25K",
-   "region": "Vice City",
-   "ax": 72,
-   "ay": 58,
-   "x": 74,
-   "y": 83,
-   "chapter": 3,
-   "pro": true,
-   "description": "Once \"Yasmani's Jewelry Jobs\" opens early in Chapter 3, each jewelry store robbery pays $10,000 to $25,000. Chain several in a row, and crack the backroom safe before the cops arrive. Sell the haul to Yasmani.",
-   "teaser": "$10K–$25K per store",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro22",
-   "category": "mission",
-   "title": "Pilot Pete's $20K air drops",
-   "region": "Ambrosia",
-   "ax": 47,
-   "ay": 25,
-   "x": 40,
-   "y": 46,
-   "chapter": 4,
-   "pro": true,
-   "description": "Chapter 4 side jobs. Start with \"Passing the Torch\" at Sundown Private Airfield in Leonard County, then fly drops from Wild Hog, Southpoint and Avery Allen & Co. Each run pays $20,000 if all 7 packages land before the deadline (the first job pays less). Stay out of the red circles on your map to keep the police off you.",
-   "teaser": "$20K per run",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "pro23",
-   "category": "secret",
-   "title": "'95 Grotti Cheetah (Ultimate)",
-   "region": "Vice City",
-   "ax": 79,
-   "ay": 44,
-   "x": 77,
-   "y": 72,
-   "chapter": 5,
-   "pro": true,
-   "description": "Ultimate Edition owners: the white '95 Grotti Cheetah with its red retro livery unlocks in Chapter 5 at the Pegassi Residences building, through an Exploration task. It's one of the most-wanted classic cars in the game.",
-   "teaser": "Ultimate Edition supercar",
-   "added": "2026-11-28"
-  }
- ],
- "checklists": [
-  {
-   "id": "launch",
-   "title": "Launch Day Prep",
-   "description": "Get ready before Nov 19.",
-   "items": [
+  "version": 10,
+  "updatedAt": "2026-11-30",
+  "categories": [
     {
-     "id": "l1",
-     "title": "Pre-order or pre-load the game",
-     "hint": "Pre-loading means you can play the minute it unlocks."
+      "id": "collectible",
+      "label": "Collectibles",
+      "color": "#FFC53D",
+      "icon": "★"
     },
     {
-     "id": "l2",
-     "title": "Free up console storage",
-     "hint": "Open-world games are huge — clear space early."
+      "id": "money",
+      "label": "Money",
+      "color": "#3DFF9A",
+      "icon": "$"
     },
     {
-     "id": "l3",
-     "title": "Update your console and controller",
-     "hint": "Avoid a surprise system update at midnight."
+      "id": "mission",
+      "label": "Missions",
+      "color": "#FF2E88",
+      "icon": "!"
     },
     {
-     "id": "l4",
-     "title": "Set up clip capture",
-     "hint": "Turn on game capture so you can save your best moments."
+      "id": "shop",
+      "label": "Shops",
+      "color": "#19F0D8",
+      "icon": "◆"
     },
     {
-     "id": "l5",
-     "title": "Check the Millionaire's Row map daily",
-     "hint": "New pins go live as players discover them."
+      "id": "secret",
+      "label": "Secrets",
+      "color": "#9D6BFF",
+      "icon": "?"
     }
-   ]
-  },
-  {
-   "id": "collectibles",
-   "title": "Collectibles",
-   "description": "Collectibles and treasure, region by region. New sets added as they are confirmed.",
-   "items": [
+  ],
+  "regions": [
     {
-     "id": "c1",
-     "title": "Unlock treasure diving with Kenton",
-     "hint": "Finish the Chapter 1 mission \"Island Dreams\".",
-     "pinId": "k1"
+      "name": "Vice City",
+      "x": 73,
+      "y": 85,
+      "ax": 74,
+      "ay": 40
     },
     {
-     "id": "c2",
-     "title": "Dive your first shipwreck site",
-     "hint": "Look for purple chest icons around the Keys.",
-     "pinId": "k2"
-    }
-   ]
-  },
-  {
-   "id": "story",
-   "title": "Story Missions",
-   "description": "Track your story progress, spoiler-free.",
-   "items": [
+      "name": "Leonida Keys",
+      "x": 28,
+      "y": 92,
+      "ax": 30,
+      "ay": 70
+    },
     {
-     "id": "s1",
-     "title": "Island Dreams (work for Kenton)",
-     "hint": "Chapter 1, Key Lento.",
-     "pinId": "k1"
+      "name": "Grassrivers",
+      "x": 50,
+      "y": 62,
+      "ax": 52,
+      "ay": 31.5
+    },
+    {
+      "name": "Port Gellhorn",
+      "x": 22,
+      "y": 34,
+      "ax": 21,
+      "ay": 34
+    },
+    {
+      "name": "Ambrosia",
+      "x": 37,
+      "y": 42,
+      "ax": 44,
+      "ay": 19
+    },
+    {
+      "name": "Mount Kalaga",
+      "x": 68,
+      "y": 25,
+      "ax": 66,
+      "ay": 10
     }
-   ]
-  }
- ],
- "guides": [
-  {
-   "id": "how",
-   "title": "How to use Millionaire's Row",
-   "summary": "Map, checklists and guides — and how they update.",
-   "readMinutes": 1,
-   "body": [
-    "The map shows every discovered location by category. Tap the filters at the top to show only what you’re hunting for, then tap a pin for details.",
-    "Checklists save your progress on this device. Tick items off as you go and watch your completion percentage climb.",
-    "Content updates live. As players discover new locations after Nov 19, they appear here without needing an app update."
-   ]
-  },
-  {
-   "id": "money-basics",
-   "title": "Money-making basics for open-world crime games",
-   "summary": "The principles that carry over to every game in the genre.",
-   "readMinutes": 3,
-   "body": [
-    "Big open-world crime games almost always reward the same habits. Until we confirm the specifics in-game, these are the safest bets:",
-    "• Finish story missions early — they usually unlock the best income sources.",
-    "• Invest in businesses or properties when they appear; passive income adds up.",
-    "• Don’t overspend on cars and outfits in the first hours.",
-    "• Save before risky jobs so a failed attempt doesn’t cost you.",
-    "We’ll replace this with tested, game-specific methods as soon as the game is out."
-   ]
-  },
-  {
-   "id": "best-money",
-   "title": "Fastest money methods (tested)",
-   "summary": "Ranked by cash per hour, updated weekly after launch.",
-   "readMinutes": 5,
-   "pro": true,
-   "body": [
-    "Available after launch. Pro members get each update first."
-   ]
-  }
- ]
+  ],
+  "pins": [
+    {
+      "id": "k1",
+      "category": "money",
+      "title": "Kenton's dive shop",
+      "description": "Kenton's beach shop on Key Lento, Mariana County. Finish the Chapter 1 story mission \"Island Dreams\" here to unlock treasure diving, one of the best early money makers.\n\n🔒 Pro: Treasure Diving Playbook: all 7 shipwreck sets, each worth tens of thousands, and how to clear them fast.",
+      "region": "Leonida Keys",
+      "x": 30,
+      "y": 90,
+      "ax": 33,
+      "ay": 74,
+      "chapter": 1
+    },
+    {
+      "id": "k2",
+      "category": "collectible",
+      "title": "Treasure dive sites",
+      "description": "After Island Dreams, purple chest icons mark shipwreck dive sites around the Keys. Take Kenton's boat out and dive with scuba gear and a metal detector.\n\n🔒 Pro: Treasure Diving Playbook: all 7 sets, which ones count toward 100%, and pro diving tips.",
+      "region": "Leonida Keys",
+      "x": 34,
+      "y": 95,
+      "ax": 38,
+      "ay": 80,
+      "chapter": 1
+    },
+    {
+      "id": "f1",
+      "category": "money",
+      "title": "Moses: car buyer",
+      "description": "Moses buys stolen cars in Port Gellhorn, Kelly County. Unlocks in Chapter 2. Cars with a tracker won't sell here, so pick older models.\n\n🔒 Pro: Randy's wish list pays $30K+ a car, and \"Moses only takes clean cars\" shows how to check a car before you steal it.",
+      "region": "Port Gellhorn",
+      "x": 24,
+      "y": 30,
+      "ax": 15,
+      "ay": 42,
+      "chapter": 2
+    },
+    {
+      "id": "f2",
+      "category": "money",
+      "title": "Tyrone: fence",
+      "description": "Fence in La Perle, Vice City, from Chapter 3. Pays the most for narcotics.\n\n🔒 Pro: Hideout Drugs to Tyrone: where to get the product he pays top dollar for.",
+      "region": "Vice City",
+      "x": 70,
+      "y": 80,
+      "ax": 70,
+      "ay": 55,
+      "chapter": 3
+    },
+    {
+      "id": "f3",
+      "category": "money",
+      "title": "Yasmani: fence",
+      "description": "Fence in Little Cuba, Vice City, from Chapter 3. Pays the most for jewelry and marked bills.\n\n🔒 Pro: Jewelry store runs pay $10K–$25K each, and Vault Payday is worth up to $205K.",
+      "region": "Vice City",
+      "x": 78,
+      "y": 82,
+      "ax": 86,
+      "ay": 57,
+      "chapter": 3
+    },
+    {
+      "id": "g1",
+      "category": "shop",
+      "title": "Hamlet gun store",
+      "description": "Gun store in Hamlet, Vice-Dale County, on the city's edge. Weapons, ammo and body armor.\n\n🔒 Pro: The Vice-Dale warehouse holds 3 free weapons and about $13K in loot.",
+      "region": "Vice City",
+      "x": 66,
+      "y": 88,
+      "ax": 64,
+      "ay": 62,
+      "chapter": 1
+    },
+    {
+      "id": "g2",
+      "category": "shop",
+      "title": "Pawn & Gun, Port Gellhorn",
+      "description": "Pawn and gun store in Port Gellhorn, Kelly County. Handy before missions up the coast.\n\n🔒 Pro: The Tiger Motel safe also has a free Laird 350 sniper rifle.",
+      "region": "Port Gellhorn",
+      "x": 20,
+      "y": 28,
+      "ax": 19,
+      "ay": 38,
+      "chapter": null
+    },
+    {
+      "id": "m1",
+      "category": "shop",
+      "title": "Rideout Customs",
+      "description": "Vice City mod shop for custom rims, interiors and show-car builds. Ultimate Edition owners only.\n\n🔒 Pro: See the '95 Grotti Cheetah pin for where to get it in Chapter 5.",
+      "region": "Vice City",
+      "x": 72,
+      "y": 86,
+      "ax": 63,
+      "ay": 59,
+      "chapter": 1
+    },
+    {
+      "id": "m2",
+      "category": "shop",
+      "title": "One-Eyed Willie's",
+      "description": "Off-road mod shop at Lake Leonida with hand-painted finishes. Ultimate Edition owners only.\n\n🔒 Pro: Randy's wish list: the high-end cars worth $30K+ each.",
+      "region": "Ambrosia",
+      "x": 40,
+      "y": 40,
+      "ax": 40,
+      "ay": 24,
+      "chapter": 1
+    },
+    {
+      "id": "pro1",
+      "category": "money",
+      "title": "Treasure diving playbook",
+      "description": "Seven shipwreck sets around the Keys, each worth tens of thousands. Five count toward 100%, and all seven complete Underwater Discoveries. Dive in daylight, sweep the detector slowly, surface before oxygen runs out, and sell to Kenton after every set.",
+      "region": "Leonida Keys",
+      "x": 26,
+      "y": 88,
+      "ax": 28,
+      "ay": 72,
+      "pro": true,
+      "chapter": 1,
+      "teaser": "7 shipwreck sets, worth tens of thousands each"
+    },
+    {
+      "id": "pro2",
+      "category": "money",
+      "title": "Randy: high-end cars",
+      "description": "Randy in Balsero, Vice City, buys high-end cars that carry advanced trackers. Unlocks in Chapter 3 after the mission where you steal the Zorrusso for him. Your best payout for stolen cars.",
+      "region": "Vice City",
+      "x": 76,
+      "y": 76,
+      "ax": 78,
+      "ay": 52,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "Your best payout for stolen cars"
+    },
+    {
+      "id": "pro3",
+      "category": "secret",
+      "title": "Fence cheat sheet",
+      "description": "Don't sell everything to one buyer. Narcotics go to Tyrone in La Perle; jewelry and marked bills go to Yasmani in Little Cuba. Early fences in the Keys pay very little, so hold your loot until Chapter 3 if you can.",
+      "region": "Vice City",
+      "x": 68,
+      "y": 84,
+      "ax": 57,
+      "ay": 64,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "Which fence pays most for each kind of loot"
+    },
+    {
+      "id": "pro4",
+      "category": "secret",
+      "title": "Garage drop-off trick",
+      "description": "From Chapter 3, once Yasmani is unlocked, drop stolen goods at your nearest garage and pick which fence buys them. Your partner drives off and sells them for you. No more long drives across the map.",
+      "region": "Vice City",
+      "x": 80,
+      "y": 88,
+      "ax": 82,
+      "ay": 62,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "Sell loot without driving across the map"
+    },
+    {
+      "id": "b1",
+      "category": "shop",
+      "title": "Pay 'n' Spray, Hamlet",
+      "description": "Hot car? Drive in for a respray and the cops lose track of you. Pay 'n' Spray also repairs cars and registers ones you want to keep. 19 shops across Leonida, 5 around Vice City.\n\n🔒 Pro: Randy's wish list: which hot cars are worth $30K+ each instead of a respray.",
+      "region": "Vice City",
+      "x": 64,
+      "y": 86,
+      "ax": 60,
+      "ay": 64.5,
+      "chapter": null
+    },
+    {
+      "id": "b2",
+      "category": "money",
+      "title": "Key Lento bank",
+      "description": "A small bank in the Keys, close to Jason's home. Low payout (about $5K–$20K) but a good first bank job. Bank cash comes out as marked bills, so sell it to a fence.\n\n🔒 Pro: Bank Job Money Route: which of the 22 banks to hit, in what order, up to six-figure vaults.",
+      "region": "Leonida Keys",
+      "x": 32,
+      "y": 92,
+      "ax": 30,
+      "ay": 77,
+      "chapter": 3
+    },
+    {
+      "id": "b3",
+      "category": "shop",
+      "title": "Persistence Road Garage",
+      "description": "Garage in western Bellville, north of Vice City. Buy it through the Vice City Real Estate app once Chapter 2 unlocks it.\n\n🔒 Pro: Garage Buying Order: all 8 garages, their prices, and which to buy first.",
+      "region": "Vice City",
+      "x": 70,
+      "y": 74,
+      "ax": 68,
+      "ay": 46,
+      "chapter": 2
+    },
+    {
+      "id": "b4",
+      "category": "secret",
+      "title": "How to lose the cops",
+      "description": "Break line of sight first: get out of the search cones on your minimap. Then head to a Pay 'n' Spray and respray, or swap cars.\n\n🔒 Pro: Vault Payday: the 4-star getaway plan for a heist worth up to $205K.",
+      "region": "Vice City",
+      "x": 72,
+      "y": 78,
+      "ax": 66,
+      "ay": 50.5,
+      "chapter": null
+    },
+    {
+      "id": "pro5",
+      "category": "money",
+      "title": "Bank job money route",
+      "description": "Leonida has 22 bank jobs: 14 small banks and 8 big vaults. Start small in the Keys, then work up to the big vaults in Ocean Beach and Downtown Vice City, which pay six figures. All bank cash is marked bills, and Yasmani in Little Cuba pays the most for them.",
+      "region": "Vice City",
+      "x": 82,
+      "y": 84,
+      "ax": 77,
+      "ay": 64,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "22 banks, up to six-figure vaults"
+    },
+    {
+      "id": "pro6",
+      "category": "money",
+      "title": "Garage buying order",
+      "description": "Garages are the only property you can buy. From Chapter 2, open the Vice City Real Estate app. There are 8 for sale, from $4K to $40K (about $160K for all). Buy cheap ones first for storage, then a Vice City garage close to the action.",
+      "region": "Vice City",
+      "x": 74,
+      "y": 72,
+      "ax": 73,
+      "ay": 47.5,
+      "pro": true,
+      "chapter": 2,
+      "teaser": "8 garages, $4K–$40K: what to buy first"
+    },
+    {
+      "id": "pro7",
+      "category": "secret",
+      "title": "Bank cash, fast",
+      "description": "Don't drive marked bills around. Once Yasmani is unlocked in Chapter 3, drop the loot at your nearest garage and send it to him. Your partner sells it while you start the next job.",
+      "region": "Vice City",
+      "x": 79,
+      "y": 80,
+      "ax": 80,
+      "ay": 55,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "Never carry marked bills again"
+    },
+    {
+      "id": "d1",
+      "category": "secret",
+      "title": "Jason's cash stash",
+      "description": "Before you unlock the BuckMe bank app, hide cash under the loose floorboards in Jason's bedroom at his Key Lento stilt house. Walk into the bedroom and look for the prompt to inspect the floorboards.\n\n🔒 Pro: Stalled-Car Stash Bags: a repeatable way to refill your stash, about $1,280 a bag.",
+      "region": "Leonida Keys",
+      "x": 27,
+      "y": 93,
+      "ax": 39,
+      "ay": 73.5,
+      "chapter": 1
+    },
+    {
+      "id": "d2",
+      "category": "money",
+      "title": "Don't die holding cash",
+      "description": "Cash in your pocket is gone if you die or get busted. Deposit it in BuckMe (unlocks in Chapter 1) or at an ATM before any risky job. Heads up: Family Savings can't be withdrawn.\n\n🔒 Pro: Bank Cash, Fast: drop marked bills at a garage and your partner sells them for you.",
+      "region": "Vice City",
+      "x": 75,
+      "y": 83,
+      "ax": 74,
+      "ay": 58,
+      "chapter": 1
+    },
+    {
+      "id": "pro8",
+      "category": "secret",
+      "title": "Dye Pack Jammer first",
+      "description": "Don't rob a bank or payday loan store yet. Fences refuse marked bills until you get the Dye Pack Jammer from the Chapter 3 mission Credit Check (Meet Raul's Crew).",
+      "region": "Vice City",
+      "x": 77,
+      "y": 81,
+      "ax": 76,
+      "ay": 60,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "Do this before any bank job"
+    },
+    {
+      "id": "pro9",
+      "category": "money",
+      "title": "Vault payday",
+      "description": "Big bank vaults pay up to about $205,000 in marked bills. They unlock at the end of Chapter 4 through the optional mission \"That's Where The Money Is… (Wait at the Cafe).\" You get 4 wanted stars the moment you start, so escape on a fast motorcycle through traffic, then switch vehicles. Yasmani sells security-van tips for $10,000 once you've robbed 2 Payday Loans for him.",
+      "region": "Vice City",
+      "x": 81,
+      "y": 78,
+      "ax": 83,
+      "ay": 50,
+      "pro": true,
+      "chapter": 4,
+      "teaser": "Up to $205K per vault"
+    },
+    {
+      "id": "pro10",
+      "category": "money",
+      "title": "Gang hideouts",
+      "description": "Yellow hideout icons on your map are gang stash houses (Illegal Operations). Each holds cash, jewelry or drugs, worth about $1,000 to $2,000 early on. Sell drugs and jewelry to a fence.",
+      "region": "Leonida Keys",
+      "x": 31,
+      "y": 93,
+      "ax": 17,
+      "ay": 82.5,
+      "pro": true,
+      "chapter": 1,
+      "teaser": "About $1K–$2K per hideout early on"
+    },
+    {
+      "id": "pro11",
+      "category": "secret",
+      "title": "Crack any store safe",
+      "description": "Safe codes are random every time, so online code lists won't work. Look for a sticky note, papers or a computer screen in the back office, check downed guards, or make staff tell you.",
+      "region": "Vice City",
+      "x": 67,
+      "y": 87,
+      "ax": 61,
+      "ay": 61,
+      "pro": true,
+      "chapter": null,
+      "teaser": "Where to find any store's safe code"
+    },
+    {
+      "id": "d3",
+      "category": "secret",
+      "title": "Red stars aren't safe",
+      "description": "Red stars mean you escaped the chase but you're still inside the police search area. Leave the red zone on your map, change clothes or swap cars, and don't come back to that block until it fades.\n\n🔒 Pro: Follow the Cash Truck In: the timing trick that gets you into a bank vault.",
+      "region": "Vice City",
+      "x": 74,
+      "y": 82,
+      "ax": 67,
+      "ay": 57,
+      "chapter": null
+    },
+    {
+      "id": "d4",
+      "category": "secret",
+      "title": "Sell early, Keys fences close",
+      "description": "Brian and Donnie, the first fences in the Keys, are early-story only and pay very low. Don't stockpile loot for them; Dunk, Tyrone and Yasmani stay open for good.\n\n🔒 Pro: Fence Cheat Sheet: which fence pays the most for each type of loot.",
+      "region": "Leonida Keys",
+      "x": 33,
+      "y": 94,
+      "ax": 35,
+      "ay": 77,
+      "chapter": 1
+    },
+    {
+      "id": "pro12",
+      "category": "money",
+      "title": "Hideout drugs to Tyrone",
+      "description": "Drugs you take from gang hideouts sell best to Tyrone in La Perle (unlocks in Chapter 3), who pays the top rate for narcotics. Early fences pay low for the same bag.",
+      "region": "Vice City",
+      "x": 76,
+      "y": 79,
+      "ax": 71,
+      "ay": 52,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "Top dollar for hideout product"
+    },
+    {
+      "id": "pro13",
+      "category": "money",
+      "title": "Jewelry to Yasmani",
+      "description": "Jewelry store robberies open through Yasmani's jobs in Chapter 3, and Yasmani in Little Cuba pays the top rate for jewelry. Don't sell to the nearest fence.",
+      "region": "Vice City",
+      "x": 80,
+      "y": 82,
+      "ax": 84,
+      "ay": 56,
+      "pro": true,
+      "chapter": 3,
+      "teaser": "The top rate for jewelry"
+    },
+    {
+      "id": "pro14",
+      "category": "secret",
+      "title": "Moses only takes clean cars",
+      "description": "Moses in Port Gellhorn buys stolen cars only if they have no tracker. Scan the car with the WAINK app on your phone before you drive it over.",
+      "region": "Port Gellhorn",
+      "x": 21,
+      "y": 31,
+      "ax": 17,
+      "ay": 45,
+      "pro": true,
+      "chapter": 2,
+      "teaser": "Check this before you steal a car"
+    },
+    {
+      "id": "pro15",
+      "category": "money",
+      "title": "Follow the cash truck in",
+      "description": "Bank vaults only open when a cash truck arrives, so wait for the delivery and enter the vault while it's open. Get the Dye Pack Jammer first (see the Dye Pack pin).",
+      "region": "Vice City",
+      "x": 79,
+      "y": 77,
+      "ax": 81,
+      "ay": 47,
+      "pro": true,
+      "chapter": 4,
+      "teaser": "The way into a bank vault"
+    },
+    {
+      "id": "e1",
+      "category": "secret",
+      "title": "Chapter 1 cash gets wiped",
+      "region": "Leonida Keys",
+      "ax": 36.5,
+      "ay": 75.5,
+      "x": 29,
+      "y": 92,
+      "description": "Whatever cash you build up in Chapter 1 is gone when the chapter ends. Don't grind for money early. Push the story and save your big money runs for Chapter 2 and later.\n\n🔒 Pro: For Chapter 3 onward, see Randy's wish list ($30K+ a car) and Pilot Pete's $20K air drops.",
+      "chapter": 1,
+      "added": "2026-11-28"
+    },
+    {
+      "id": "e2",
+      "category": "money",
+      "title": "Plane crash loot",
+      "region": "Grassrivers",
+      "ax": 50,
+      "ay": 34,
+      "x": 50,
+      "y": 64,
+      "description": "See a plane trailing smoke over Grassrivers? Chase it to the wreck. Most crash sites have about $1,000 in product on the ground, plus a flare gun on a nearby body. Rival crews and cops show up within minutes, so grab it and go.\n\n🔒 Pro: Exotic Animals Front ($2,300) and the Vice-Dale warehouse (~$13K plus a $6K card).",
+      "chapter": 1,
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro16",
+      "category": "money",
+      "title": "Exotic Animals Front stash",
+      "region": "Leonida Keys",
+      "ax": 32,
+      "ay": 75.5,
+      "x": 31,
+      "y": 91,
+      "pro": true,
+      "description": "Do your neighbor Shirley's errand: buy her rum at the Key Lento liquor store. Come back, climb the fence beside the store into the courtyard and clear the yard. The parrot tips you off: about $1,300 is in the vent by the generator. The backroom safe holds about $900 and the register $100, roughly $2,300 total.",
+      "chapter": 1,
+      "teaser": "About $2,300 in one stop",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro17",
+      "category": "money",
+      "title": "Vice-Dale warehouse jackpot",
+      "region": "Vice City",
+      "ax": 58,
+      "ay": 68,
+      "x": 63,
+      "y": 89,
+      "pro": true,
+      "description": "A free-roam warehouse about three miles south of Hamlet, worth roughly $13,000 in cash and product. The office safe holds a rare Leroy Rook card that a pawn shop buys for about $6,000. It's heavily guarded and the cops come fast, so park a quick getaway car outside. Weapons inside: Type 9 SMG by the entrance, Duke 556 rifle near a body, Kalinga 50 pistol in the office.",
+      "chapter": 1,
+      "teaser": "~$13K, a $6K card and 3 weapons",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro18",
+      "category": "money",
+      "title": "Tiger motel safe",
+      "region": "Vice City",
+      "ax": 62,
+      "ay": 67.5,
+      "x": 66,
+      "y": 90,
+      "pro": true,
+      "description": "Rundown motel south of Hamlet. Follow the screaming. There's a loose tiger inside. Get past it and the safe holds over $1,000, with about $640 in product on a nearby table. The weapon case has the Laird 350 sniper rifle.",
+      "chapter": 1,
+      "teaser": "$1K+ safe and a sniper rifle",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro19",
+      "category": "money",
+      "title": "Stalled-car stash bags",
+      "region": "Grassrivers",
+      "ax": 43,
+      "ay": 45,
+      "x": 45,
+      "y": 70,
+      "pro": true,
+      "description": "Stop for drivers with broken-down cars anywhere in Leonida. If they tell you to get lost, the car is a front. Check the trunk for a duffel with about $1,280 in product. It's repeatable. Sell at Brian's Lockup, which pays into your mailbox the next day.",
+      "chapter": 1,
+      "teaser": "~$1,280 a bag, repeatable",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "e3",
+      "category": "money",
+      "title": "Pay 'n' Spray buys tracked cars",
+      "region": "Vice City",
+      "ax": 66,
+      "ay": 53,
+      "x": 72,
+      "y": 79,
+      "chapter": 3,
+      "description": "Starting early in Chapter 3, any Pay 'n' Spray will buy stolen cars, including ones with Standard Trackers that Moses turns down. A good car fetches about $4,000 or more.\n\n🔒 Pro: Randy's wish list pays $30K to $35K for the right cars.",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "e4",
+      "category": "secret",
+      "title": "Squalo speedboat (Ultimate)",
+      "region": "Vice City",
+      "ax": 85,
+      "ay": 62,
+      "x": 80,
+      "y": 86,
+      "chapter": 4,
+      "description": "Ultimate Edition owners: a pink-and-blue Shitzu Squalo boat is waiting at a Washington Beach canal dock from Chapter 4. Look under Personal in the map index. It comes with a weapons crate full of explosives.\n\n🔒 Pro: The '95 Grotti Cheetah: where it unlocks in Chapter 5.",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro20",
+      "category": "money",
+      "title": "Randy's wish list: $30K+ a car",
+      "region": "Vice City",
+      "ax": 75,
+      "ay": 50,
+      "x": 75,
+      "y": 77,
+      "chapter": 3,
+      "pro": true,
+      "description": "After \"Clonin' Keys, Makin' GS\" (stealing the Zorrusso) halfway through Chapter 3, you get the Key Cloner and Randy's list of high-end sports cars (16 to 18, depending on the guide). They roam Vice City. Deliver each in perfect condition for about $30,000 to $35,000, since damage cuts the price. Randy marks some parked ones, and texting him from your phone's Reminders gets you more spots. It's a one-time pot worth over $500,000.",
+      "teaser": "$30K–$35K a car",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro21",
+      "category": "money",
+      "title": "Jewelry store runs: $10K–$25K",
+      "region": "Vice City",
+      "ax": 72,
+      "ay": 58,
+      "x": 74,
+      "y": 83,
+      "chapter": 3,
+      "pro": true,
+      "description": "Once \"Yasmani's Jewelry Jobs\" opens early in Chapter 3, each jewelry store robbery pays $10,000 to $25,000. Chain several in a row, and crack the backroom safe before the cops arrive. Sell the haul to Yasmani.",
+      "teaser": "$10K–$25K per store",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro22",
+      "category": "mission",
+      "title": "Pilot Pete's $20K air drops",
+      "region": "Ambrosia",
+      "ax": 47,
+      "ay": 25,
+      "x": 40,
+      "y": 46,
+      "chapter": 4,
+      "pro": true,
+      "description": "Chapter 4 side jobs. Start with \"Passing the Torch\" at Sundown Private Airfield in Leonard County, then fly drops from Wild Hog, Southpoint and Avery Allen & Co. Each run pays $20,000 if all 7 packages land before the deadline (the first job pays less). Stay out of the red circles on your map to keep the police off you.",
+      "teaser": "$20K per run",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro23",
+      "category": "secret",
+      "title": "'95 Grotti Cheetah (Ultimate)",
+      "region": "Vice City",
+      "ax": 79,
+      "ay": 44,
+      "x": 77,
+      "y": 72,
+      "chapter": 5,
+      "pro": true,
+      "description": "Ultimate Edition owners: the white '95 Grotti Cheetah with its red retro livery unlocks in Chapter 5 at the Pegassi Residences building, through an Exploration task. It's one of the most-wanted classic cars in the game.",
+      "teaser": "Ultimate Edition supercar",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "pro24",
+      "category": "secret",
+      "title": "Red-tracker cars: sell, don't keep",
+      "region": "Vice City",
+      "x": 70,
+      "y": 81,
+      "chapter": 3,
+      "pro": true,
+      "description": "High-end cars often carry a red (Advanced) tracker. Drop below the speed limit for about 5 seconds and it pings the police. You can't keep these cars: they won't go in your garage and Pay 'n' Spray can't strip the tracker. Stay on the freeway, keep your speed up, and drive straight to a Pay 'n' Spray to sell it. Every crash lowers what you get paid.",
+      "teaser": "Why your supercar keeps calling the cops",
+      "ax": 68,
+      "ay": 56,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "pro25",
+      "category": "secret",
+      "title": "Truffade Thrax: how to unlock it",
+      "region": "Vice City",
+      "x": 78,
+      "y": 74,
+      "chapter": 5,
+      "pro": true,
+      "description": "The Thrax hypercar comes from a spawn cheat. Finish the main story, then complete every shopping challenge to unlock it in the Cheats menu. The button code isn't confirmed yet, and we'll add it here as soon as two sources agree. Heads up: using any cheat turns off trophies, achievements and saving for the rest of that session, so save first.",
+      "teaser": "How to unlock the Thrax",
+      "ax": 80,
+      "ay": 46,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "pro26",
+      "category": "collectible",
+      "title": "Assassin Nipper .38 (free gun)",
+      "region": "Leonida Keys",
+      "x": 36,
+      "y": 97,
+      "chapter": 1,
+      "pro": true,
+      "description": "A one-of-a-kind pistol you can grab for free. Take a boat or jet ski to the southeast island of the Permit Keys, east of the Mile Zero Air Station. On the shore there's a shipwrecked boat: open the small hatch in its floor. Unique guns like this one can't be modified.",
+      "teaser": "Free unique pistol",
+      "ax": 40,
+      "ay": 83,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "pro27",
+      "category": "collectible",
+      "title": "Smuggler's Gorse 425 shotgun",
+      "region": "Leonida Keys",
+      "x": 33,
+      "y": 96,
+      "chapter": 1,
+      "pro": true,
+      "description": "A free unique shotgun next to an abandoned smuggler boat on the northernmost island of the Permit Keys. Follow the coastline to find it. It's on a different island from the Assassin Nipper, so bring a boat and grab both in one trip.",
+      "teaser": "Free unique shotgun",
+      "ax": 36,
+      "ay": 82,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "pro28",
+      "category": "collectible",
+      "title": "Kingfisher W22 rifle",
+      "region": "Grassrivers",
+      "x": 47,
+      "y": 63,
+      "chapter": 1,
+      "pro": true,
+      "description": "Wait until Donnie calls you about the Kingfisher Compound robbery, then hit the compound in Grassrivers. Come in by boat so you can take the pier and handle the guards first. The rifle is in a weapon crate on a desk inside the building closest to the water.",
+      "teaser": "Free rifle at a gang compound",
+      "ax": 46,
+      "ay": 35,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "pro29",
+      "category": "collectible",
+      "title": "Marabunta Grande Hobo shotgun",
+      "region": "Vice City",
+      "x": 63,
+      "y": 91,
+      "chapter": 1,
+      "pro": true,
+      "description": "Head south from Hamlet toward the highway and find the industrial storage building near the road. You'll hear someone screaming as you get close. Search every room inside, not just the first one: the shotgun is in a weapon case.",
+      "teaser": "Free sawed-off shotgun",
+      "ax": 58,
+      "ay": 70,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "e5",
+      "category": "shop",
+      "title": "Impound lot: get your car back",
+      "region": "Port Gellhorn",
+      "x": 22,
+      "y": 27,
+      "chapter": 2,
+      "description": "If you leave your car in a police search area after a crime, the cops impound it. The lot is next to the Port Gellhorn police station. You can drive straight through the fence, but the two officers inside will give you 2 stars, so be ready to run. Later in the game the Scooter Bros app can bring your car back for a fee.\n\n🔒 Pro: Which stolen cars you can't keep, and what to do with them.",
+      "ax": 21,
+      "ay": 37,
+      "added": "2026-11-30"
+    },
+    {
+      "id": "e6",
+      "category": "secret",
+      "title": "Scan before you steal",
+      "region": "Vice City",
+      "x": 75,
+      "y": 85,
+      "chapter": 1,
+      "description": "Before you touch a car, scan it with the WAiNK app on your phone. It shows the alarm, whether the car is keyless, and what kind of tracker it has. Smashing a window is fast but can set off the alarm, so scan first and choose your target.\n\n🔒 Pro: Red-tracker cars: why they call the cops, and how to cash them in.",
+      "ax": 74,
+      "ay": 60,
+      "added": "2026-11-30"
+    }
+  ],
+  "checklists": [
+    {
+      "id": "launch",
+      "title": "Launch Day Prep",
+      "description": "Get ready before Nov 19.",
+      "items": [
+        {
+          "id": "l1",
+          "title": "Pre-order or pre-load the game",
+          "hint": "Pre-loading means you can play the minute it unlocks."
+        },
+        {
+          "id": "l2",
+          "title": "Free up console storage",
+          "hint": "Open-world games are huge — clear space early."
+        },
+        {
+          "id": "l3",
+          "title": "Update your console and controller",
+          "hint": "Avoid a surprise system update at midnight."
+        },
+        {
+          "id": "l4",
+          "title": "Set up clip capture",
+          "hint": "Turn on game capture so you can save your best moments."
+        },
+        {
+          "id": "l5",
+          "title": "Check the Millionaire's Row map daily",
+          "hint": "New pins go live as players discover them."
+        }
+      ]
+    },
+    {
+      "id": "collectibles",
+      "title": "Collectibles",
+      "description": "Collectibles and treasure, region by region. New sets added as they are confirmed.",
+      "items": [
+        {
+          "id": "c1",
+          "title": "Unlock treasure diving with Kenton",
+          "hint": "Finish the Chapter 1 mission \"Island Dreams\".",
+          "pinId": "k1"
+        },
+        {
+          "id": "c2",
+          "title": "Dive your first shipwreck site",
+          "hint": "Look for purple chest icons around the Keys.",
+          "pinId": "k2"
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "title": "Story Missions",
+      "description": "Track your story progress, spoiler-free.",
+      "items": [
+        {
+          "id": "s1",
+          "title": "Island Dreams (work for Kenton)",
+          "hint": "Chapter 1, Key Lento.",
+          "pinId": "k1"
+        }
+      ]
+    }
+  ],
+  "guides": [
+    {
+      "id": "how",
+      "title": "How to use Millionaire's Row",
+      "summary": "Map, checklists and guides — and how they update.",
+      "readMinutes": 1,
+      "body": [
+        "The map shows every discovered location by category. Tap the filters at the top to show only what you’re hunting for, then tap a pin for details.",
+        "Checklists save your progress on this device. Tick items off as you go and watch your completion percentage climb.",
+        "Content updates live. As players discover new locations after Nov 19, they appear here without needing an app update."
+      ]
+    },
+    {
+      "id": "money-basics",
+      "title": "Money-making basics for open-world crime games",
+      "summary": "The principles that carry over to every game in the genre.",
+      "readMinutes": 3,
+      "body": [
+        "Big open-world crime games almost always reward the same habits. Until we confirm the specifics in-game, these are the safest bets:",
+        "• Finish story missions early — they usually unlock the best income sources.",
+        "• Invest in businesses or properties when they appear; passive income adds up.",
+        "• Don’t overspend on cars and outfits in the first hours.",
+        "• Save before risky jobs so a failed attempt doesn’t cost you.",
+        "We’ll replace this with tested, game-specific methods as soon as the game is out."
+      ]
+    },
+    {
+      "id": "best-money",
+      "title": "Fastest money methods (tested)",
+      "summary": "Ranked by cash per hour, updated weekly after launch.",
+      "readMinutes": 5,
+      "pro": true,
+      "body": [
+        "Available after launch. Pro members get each update first."
+      ]
+    }
+  ]
 }
