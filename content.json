@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "updatedAt": "2026-12-03",
   "categories": [
     {
@@ -335,7 +335,7 @@
     {
       "id": "d1",
       "category": "secret",
-      "title": "Jason's cash stash",
+      "title": "⏳ Jason's cash stash",
       "description": "Before you unlock the BuckMe bank app, hide cash under the loose floorboards in Jason's bedroom at his Key Lento stilt house. Walk into the bedroom and look for the prompt to inspect the floorboards.\n\n🔒 Pro: Stalled-Car Stash Bags: a repeatable way to refill your stash, about $1,280 a bag.",
       "region": "Leonida Keys",
       "x": 27,
@@ -798,7 +798,7 @@
     {
       "id": "pro31",
       "category": "secret",
-      "title": "Free pink Growler + free garage",
+      "title": "⏳ Free pink Growler + free garage",
       "region": "Vice City",
       "x": 74,
       "y": 73,
@@ -858,7 +858,7 @@
     {
       "id": "e7",
       "category": "mission",
-      "title": "Monty's gold pistol: don't miss it",
+      "title": "⏳ Monty's gold pistol: don't miss it",
       "region": "Grassrivers",
       "x": 44,
       "y": 72,
@@ -907,9 +907,91 @@
       ]
     },
     {
+      "id": "ch1",
+      "title": "Before Chapter 1 Ends",
+      "description": "Starting the mission Tourist Trap locks you out of all of this for good. There are no mission replays.",
+      "items": [
+        {
+          "id": "a1",
+          "title": "Put $5,000 in Family Savings",
+          "hint": "Wallet cash, BuckMe checking and your stash are wiped when Chapter 1 ends.",
+          "pinId": "e1"
+        },
+        {
+          "id": "a2",
+          "title": "Empty Jason's floorboard stash",
+          "hint": "You lose the Key Lento house when Tourist Trap starts.",
+          "pinId": "d1"
+        },
+        {
+          "id": "a3",
+          "title": "Do Shirley's two jobs",
+          "hint": "Get Shirley's Rum, then Steal the Scooter. Jason's neighbor offers both."
+        },
+        {
+          "id": "a4",
+          "title": "Do Ring the Bell! with Cal",
+          "hint": "Only open until you meet Brian at the start of Swamped."
+        },
+        {
+          "id": "a5",
+          "title": "Grab Donnie's revolver in Don Gone",
+          "hint": "Open the trunk of Donnie's car before you destroy it. His sunglasses are on the trailer bathroom shelf."
+        },
+        {
+          "id": "a6",
+          "title": "Get Lucia's sunglasses in Day Release",
+          "hint": "Talk to the couple on the yacht's middle deck."
+        },
+        {
+          "id": "a7",
+          "title": "Buy Lucia's necklace",
+          "hint": "The $475 gold chain at The Siren's Chest, Key Lento."
+        },
+        {
+          "id": "a8",
+          "title": "Spend leftover cash",
+          "hint": "Anything you can't bank, spend on guns or clothes before Tourist Trap."
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "Before Chapter 2 Ends",
+      "description": "Opening the bathroom door in your Starlet Motel room starts Checking Out and moves you to Vice City. Do this list first.",
+      "items": [
+        {
+          "id": "b1",
+          "title": "Don't open the motel bathroom door yet",
+          "hint": "That door is the point of no return for Chapter 2."
+        },
+        {
+          "id": "b2",
+          "title": "Get Lucia's necklace back",
+          "hint": "Pay the motel bill at reception as Lucia."
+        },
+        {
+          "id": "b3",
+          "title": "Grab the motel cards and magazines",
+          "hint": "Fridge, washing machine, office bathroom, reception and cafeteria counter."
+        },
+        {
+          "id": "b4",
+          "title": "Register the cars you want to keep",
+          "hint": "Take them to Moses before you leave.",
+          "pinId": "f1"
+        },
+        {
+          "id": "b5",
+          "title": "Finish any hourglass jobs",
+          "hint": "Time-limited jobs vanish if you leave their area."
+        }
+      ]
+    },
+    {
       "id": "ch3",
-      "title": "Chapter 3: Do These First",
-      "description": "Grab these before you push the Chapter 3 story. Some of them disappear.",
+      "title": "Before Chapter 3 Ends",
+      "description": "Finishing The Cartel Heist ends Chapter 3. Grab these first, some of them are gone for good after that.",
       "items": [
         {
           "id": "h1",
