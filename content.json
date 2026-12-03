@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-02",
+  "version": 13,
+  "updatedAt": "2026-12-03",
   "categories": [
     {
       "id": "collectible",
@@ -794,6 +794,79 @@
       "ax": 26,
       "ay": 82,
       "added": "2026-12-02"
+    },
+    {
+      "id": "pro31",
+      "category": "secret",
+      "title": "Free pink Growler + free garage",
+      "region": "Vice City",
+      "x": 74,
+      "y": 73,
+      "chapter": 3,
+      "pro": true,
+      "description": "A free sports car and a free garage, but only in Chapter 3. In the Bayside apartment, flip the notepad by the bed (15) and check the dog photo in the kitchen (Muffins). Log into the bedroom laptop with Muffins, Queen, 15, then open WhatUp and read the Unknown chat for the code 92665. Drive to the garage with the pink bow next to Auntie's Place in La Perle and enter it. Vanessa's Growler is yours, plus the garage. Keep it, or sell it for about $20,600.",
+      "teaser": "Free car and garage before Chapter 3 ends",
+      "ax": 72,
+      "ay": 45,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "pro32",
+      "category": "collectible",
+      "title": "Mercenary LMG 6 (free machine gun)",
+      "region": "Vice City",
+      "x": 82,
+      "y": 85,
+      "chapter": 3,
+      "pro": true,
+      "description": "One of the strongest guns in the game sits in a yellow shipping container at the Port Vice City docks. During the lock-cutting job at the docks, climb up to the yellow container and cut it open. It's yours for good. Unique guns like this can't be modified.",
+      "teaser": "Free LMG at the docks",
+      "ax": 88,
+      "ay": 60,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "pro33",
+      "category": "collectible",
+      "title": "Black Eagle warehouse: 2 free guns",
+      "region": "Vice City",
+      "x": 61,
+      "y": 82,
+      "chapter": 3,
+      "pro": true,
+      "description": "The warehouse next to the Black Eagle gun shop in Balsero hides two unique weapons. The office door code is 789987 (it's on the shooting target in the shop) and the safe code is 031462, with the zero first. The safe holds the Black Eagle Import Kalinga .50 pistol. Then head past the cargo truck to the rifle cage for the Black Eagle Import M306 TMR. Workers inside don't want you there, so go in quiet.",
+      "teaser": "Two free guns behind two codes",
+      "ax": 55,
+      "ay": 58,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "pro34",
+      "category": "collectible",
+      "title": "Secret bunker: legendary SMG + rocket launcher",
+      "region": "Vice City",
+      "x": 62,
+      "y": 83,
+      "chapter": 3,
+      "pro": true,
+      "description": "Across the street from the Black Eagle shooting range is a trailer park. Go into the first trailer, walk to the back and open the hatch in the floor. The bunker below holds the Conspiracist Type 9 SMG, a rocket launcher, frag grenades and health items. Bring a flashlight at night: it's very dark down there.",
+      "teaser": "A hidden bunker full of gear",
+      "ax": 56,
+      "ay": 59,
+      "added": "2026-12-03"
+    },
+    {
+      "id": "e7",
+      "category": "mission",
+      "title": "Monty's gold pistol: don't miss it",
+      "region": "Grassrivers",
+      "x": 44,
+      "y": 72,
+      "chapter": 3,
+      "description": "During the Chapter 3 mission The Missing Link, after the fight with Monty, go back into the photo room. His gold Duke 1922 pistol is on the floor. Grab it before you escape the warehouse, because once the mission ends it's gone for good.\n\n🔒 Pro: the hidden bunker with a legendary SMG and a rocket launcher.",
+      "ax": 42,
+      "ay": 48,
+      "added": "2026-12-03"
     }
   ],
   "checklists": [
@@ -830,6 +903,54 @@
           "id": "g5",
           "title": "Check \"New this week\" on the map",
           "hint": "New pins go live every week as players find them."
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "title": "Chapter 3: Do These First",
+      "description": "Grab these before you push the Chapter 3 story. Some of them disappear.",
+      "items": [
+        {
+          "id": "h1",
+          "title": "Claim the free pink Growler and garage",
+          "hint": "Only in Chapter 3. Laptop password: Muffins, Queen, 15.",
+          "pinId": "pro31"
+        },
+        {
+          "id": "h2",
+          "title": "Sell jewelry and marked bills to Yasmani",
+          "hint": "He pays high in Little Cuba.",
+          "pinId": "f3"
+        },
+        {
+          "id": "h3",
+          "title": "Register standard-tracker cars at Pay 'n' Spray",
+          "hint": "Cars you had to dump before are keepers now.",
+          "pinId": "e3"
+        },
+        {
+          "id": "h4",
+          "title": "Do Race Against Yago right away",
+          "hint": "It has an hourglass. Wait too long and it's gone."
+        },
+        {
+          "id": "h5",
+          "title": "Pick up Monty's gold pistol",
+          "hint": "Photo room floor, during The Missing Link.",
+          "pinId": "e7"
+        },
+        {
+          "id": "h6",
+          "title": "Raid the secret bunker",
+          "hint": "Legendary SMG and a rocket launcher.",
+          "pinId": "pro34"
+        },
+        {
+          "id": "h7",
+          "title": "Run Randy's wish list in perfect condition",
+          "hint": "Every scratch cuts your payout.",
+          "pinId": "pro20"
         }
       ]
     },
