@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-03",
+  "version": 15,
+  "updatedAt": "2026-12-05",
   "categories": [
     {
       "id": "collectible",
@@ -673,7 +673,7 @@
       "y": 81,
       "chapter": 3,
       "pro": true,
-      "description": "High-end cars often carry a red (Advanced) tracker. Drop below the speed limit for about 5 seconds and it pings the police. You can't keep these cars: they won't go in your garage and Pay 'n' Spray can't strip the tracker. Stay on the freeway, keep your speed up, and drive straight to a Pay 'n' Spray to sell it. Every crash lowers what you get paid.",
+      "description": "High-end cars often carry a red (Advanced) tracker. Drop below the speed limit for about 5 seconds and it pings the police. Until mid-Chapter 4 you can't keep these cars: they won't go in your garage and Pay 'n' Spray can't strip the tracker. Stay on the freeway, keep your speed up, and drive straight to a Pay 'n' Spray to sell it. Every crash lowers what you get paid. From mid-Chapter 4, Randy can unlock keeping them (see 'Keep red-tracker cars').",
       "teaser": "Why your supercar keeps calling the cops",
       "ax": 68,
       "ay": 56,
@@ -867,6 +867,165 @@
       "ax": 42,
       "ay": 48,
       "added": "2026-12-03"
+    },
+    {
+      "id": "pro35",
+      "category": "secret",
+      "title": "Keep red-tracker cars + free Tempesta",
+      "region": "Vice City",
+      "x": 77,
+      "y": 75,
+      "ax": 77,
+      "ay": 51,
+      "chapter": 4,
+      "pro": true,
+      "description": "Red-tracker cars aren't throwaways forever. In Chapter 3, keep doing Randy's car list and call him for more jobs; Vice Beach and Bellville are full of his targets. About halfway through Chapter 4 he texts you for a Declasse Mamba. Deliver it and he unlocks removing and registering Advanced (red) trackers. Keep going: bring him the Truffade Thrax he asks for next, finish his last delivery job, and he hands you a Pegassi Tempesta for free.",
+      "teaser": "How to finally keep the cars with red trackers",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro36",
+      "category": "secret",
+      "title": "Criminal profile: Psycho to Professional",
+      "region": "Vice City",
+      "x": 68,
+      "y": 80,
+      "ax": 66,
+      "ay": 55,
+      "chapter": 1,
+      "pro": true,
+      "description": "GTA 6 grades how you commit crimes, and it can lock you out of the best ending. Check your level on the face icon (hold right on the D-pad). Turn on Criminal Profile pop-ups in Settings > UI. To climb: bank your cash and save first. In story missions, shoot the yellow-highlighted limbs and keep people alive to get out of Violent. Then rob stores clean: gun on the staff only, grab the camera disk, don't shoot the cameras, touch nobody, and leave before the cops arrive. 'Controlled' pop-ups are good; a purple face means reload. Running someone over drops you a level instantly. Taking someone's car does not.",
+      "teaser": "The fastest way back to Professional (and the best ending)",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "e8",
+      "category": "money",
+      "title": "The exploding whale",
+      "region": "Grassrivers",
+      "x": 40,
+      "y": 70,
+      "ax": 36,
+      "ay": 42,
+      "chapter": 1,
+      "description": "A dead whale has washed up on the beach just left of the 'Leonida' label on your map, with a couple taking photos next to it. Walk up close and its belly bursts, throwing loot across the sand. Players report up to about $50,000 in cash, though what drops varies.\n\n🔒 Pro: the Crab Lab's secret SMG and a $10K stash bag.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro37",
+      "category": "collectible",
+      "title": "Crab Lab: secret SMG + $10K bag",
+      "region": "Grassrivers",
+      "x": 49,
+      "y": 66,
+      "ax": 49,
+      "ay": 38,
+      "chapter": 1,
+      "pro": true,
+      "description": "A small research station in the Pelican Valley marsh, south of center (a boat is easiest). Turn on the power outside, then log into the computer. Brace for a giant mutant crab. The safe code is 0072. The safe gives you a second code, 0212, for the boathouse on the water. Inside: the unique Crab Shack VF-5 SMG and a stash bag worth about $10,000.",
+      "teaser": "Two codes, a mutant crab and a unique SMG",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "e9",
+      "category": "secret",
+      "title": "Reveal the whole map fast",
+      "region": "Vice City",
+      "x": 64,
+      "y": 91,
+      "ax": 60,
+      "ay": 70,
+      "chapter": 1,
+      "description": "Right after the opening missions, go to Southpoint Airfield near Hamlet. The red Duster biplane on the runway has a huge range. Fly it in long sweeping lines across Leonida and everything you pass over un-fogs on your map. About 30 to 40 minutes uncovers the whole state.\n\n🔒 Pro: the alien abduction that permanently boosts your health, stamina and focus.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro38",
+      "category": "secret",
+      "title": "Alien abduction: permanent stat boosts",
+      "region": "Port Gellhorn",
+      "x": 26,
+      "y": 32,
+      "ax": 24,
+      "ay": 30,
+      "chapter": 2,
+      "pro": true,
+      "description": "Drive the Fort Gellhorn backwoods at night and listen for a car horn glitching out with flickering lights. Follow its headlights and the trail of clothes to an abduction in progress. Later, Jason dreams of the mothership: move slowly between the eggs. The dream shows a tower by a water bridge, east of Pelican Valley next to an abandoned airfield (a helicopter makes it easy to spot). Use the code from the dream, rescue the alien in the bunker and escape. Reward: permanent increases to max health, stamina and focus.",
+      "teaser": "The secret that makes Jason permanently stronger",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro39",
+      "category": "secret",
+      "title": "'Welcome to Hell' garage: +health",
+      "region": "Port Gellhorn",
+      "x": 23,
+      "y": 28,
+      "ax": 20,
+      "ay": 33,
+      "chapter": 2,
+      "pro": true,
+      "description": "From Chapter 2, visit the garage painted 'Welcome to Hell' on Gellhorn Ave in north Port Gellhorn, at night. Leave big weapons holstered and talk to the two rockers inside. Their 'ritual' drops you into a hell arena with a boss fight. Win and you get a permanent max health increase, a T-shirt and the shotgun you fought with.",
+      "teaser": "A hidden boss fight with a permanent reward",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro40",
+      "category": "secret",
+      "title": "'No Flushers' bathroom: +stamina",
+      "region": "Leonida Keys",
+      "x": 38,
+      "y": 94,
+      "ax": 42,
+      "ay": 80,
+      "chapter": 1,
+      "pro": true,
+      "description": "Corsair Key has exactly one building: a roadside restroom. In the men's stall, scan the 'No Flushers' QR code with your phone camera. It starts a conspiracy side mission that ends in a secret lab. Finish it for a permanent max stamina increase.",
+      "teaser": "A QR code in a bathroom stall starts a secret mission",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro41",
+      "category": "collectible",
+      "title": "Gun Nut's House: unique sniper",
+      "region": "Leonida Keys",
+      "x": 33,
+      "y": 93,
+      "ax": 37,
+      "ay": 77,
+      "chapter": 1,
+      "pro": true,
+      "description": "On the southeast side of Key Lento, a gun collector's house. Save first and go in with full health: he's waiting upstairs. His briefcase holds a unique sniper rifle with better range and accuracy than the standard one. Also grab the assault rifle, ammo in the living room, a double-barrel shotgun in the bathroom, body armor in the main bedroom and a safe with cash and a pistol. Be quick, the police respond.",
+      "teaser": "A better sniper than you can buy, in Chapter 1",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "e10",
+      "category": "collectible",
+      "title": "Key Lento radio tower",
+      "region": "Leonida Keys",
+      "x": 30,
+      "y": 91.5,
+      "ax": 34,
+      "ay": 73,
+      "chapter": 1,
+      "description": "Climb the stairs and ladder of the radio tower on Key Lento. You'll find a collectible card (sell it at a pawn shop), a sniper rifle you keep permanently near the top door, and a parachute at the very top. A great first stop in Chapter 1.\n\n🔒 Pro: Gun Nut's House, with an even better unique sniper.",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "pro42",
+      "category": "secret",
+      "title": "Vans hold 10 bags",
+      "region": "Vice City",
+      "x": 72,
+      "y": 78,
+      "ax": 70,
+      "ay": 50,
+      "chapter": 2,
+      "pro": true,
+      "description": "Vans have 10 storage slots, more than anything else, even big box trucks (about 4). Register one from Chapter 2 and call it to every robbery as your loot truck. You can own 20 personal garages in total: 8 to buy, 4 from the story and 8 earned as rewards, so there's room for a van, an SUV, a truck, a bike and a fun car.",
+      "teaser": "The best loot vehicle in the game",
+      "added": "2026-12-05"
     }
   ],
   "checklists": [
@@ -912,9 +1071,14 @@
       "description": "Starting the mission Tourist Trap locks you out of all of this for good. There are no mission replays.",
       "items": [
         {
+          "id": "a9",
+          "title": "Make a manual save before Tourist Trap",
+          "hint": "It shows on your map as 'Take up Matteo's offer'. Never overwrite that save: it's your only way back to Chapter 1."
+        },
+        {
           "id": "a1",
           "title": "Put $5,000 in Family Savings",
-          "hint": "Wallet cash, BuckMe checking and your stash are wiped when Chapter 1 ends.",
+          "hint": "Wallet cash, BuckMe checking and your stash are wiped when Chapter 1 ends. Reach $10,000 and your account limit jumps to $100,000. Family Savings can't be withdrawn.",
           "pinId": "e1"
         },
         {
@@ -947,6 +1111,31 @@
           "id": "a7",
           "title": "Buy Lucia's necklace",
           "hint": "The $475 gold chain at The Siren's Chest, Key Lento."
+        },
+        {
+          "id": "a10",
+          "title": "Empty your mailbox",
+          "hint": "Brian's lockup pays into the mailbox outside Jason's house. Mailbox money doesn't carry over."
+        },
+        {
+          "id": "a11",
+          "title": "Don't upgrade Jason's car",
+          "hint": "The car and every upgrade are gone in Chapter 2. Use Joey's free repairs instead (after Just a Scratch)."
+        },
+        {
+          "id": "a12",
+          "title": "Pick up Andy's jacket for Lucia",
+          "hint": "Visit Andy before the Day Release pickup. No shop sells it."
+        },
+        {
+          "id": "a13",
+          "title": "Find Donnie's 8 lost packages",
+          "hint": "Around Cottonmouth Lake after BuckMe. Sell them before the chapter ends."
+        },
+        {
+          "id": "a14",
+          "title": "Meditate with Lucia",
+          "hint": "Follow her to the balcony after Down to Earth. It's the only meditation spot you can miss."
         },
         {
           "id": "a8",
