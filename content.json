@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "updatedAt": "2026-12-07",
   "categories": [
     {
@@ -1073,7 +1073,7 @@
     {
       "id": "pro45",
       "category": "secret",
-      "title": "Free Bravado Gauntlet Hellfire",
+      "title": "Free Devil's Rope Gauntlet (muscle car)",
       "region": "Ambrosia",
       "x": 38,
       "y": 40,
@@ -1081,8 +1081,8 @@
       "ay": 17,
       "chapter": 2,
       "pro": true,
-      "description": "One of the fastest cars in the game, GTA 6's take on the Challenger Hellcat. It's inside a gang-held warehouse just above the Eye near Ambrosia. Clear the crew (stealth or loud), grab the shotgun and loot before the police arrive, then drive it to Moses and register it for $8,500 to keep it.",
-      "teaser": "One of the fastest muscle cars, free in a warehouse",
+      "description": "A one-off Bravado Gauntlet (GTA's Dodge Challenger) called the Devil's Rope, parked in the Hog Stars biker garage on Acacia Street in Ambrosia. No lock, no tracker and no Key Cloner needed. Register it with Moses for about $8,500, or sell it for about $21,900. Grab it before you finish Randy's wish list: if you hand it to Randy, it's gone for good.",
+      "teaser": "One of the fastest muscle cars, free in a biker garage",
       "added": "2026-12-07"
     },
     {
@@ -1110,7 +1110,7 @@
       "ax": 60,
       "ay": 62,
       "chapter": 2,
-      "description": "A Vice-Dale County mansion whose double gates stay open. There's a black supercar in the driveway, but head for the garage: no alarms or cameras. Inside is a pink luxury car worth around $600K. Sometimes it's unlocked, sometimes not.\n\n🔒 Pro: the free Gauntlet Hellfire and the chrome muscle car on Catalina Key.",
+      "description": "A Vice-Dale County mansion whose double gates stay open. There's a black supercar in the driveway, but head for the garage: no alarms or cameras. Inside is a pink luxury car worth around $600K. Sometimes it's unlocked, sometimes not.\n\n🔒 Pro: the free Devil's Rope Gauntlet and the chrome muscle car on Catalina Key.",
       "added": "2026-12-07"
     },
     {
