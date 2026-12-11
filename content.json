@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "updatedAt": "2026-12-08",
+  "version": 20,
+  "updatedAt": "2026-12-11",
   "categories": [
     {
       "id": "collectible",
@@ -1445,6 +1445,78 @@
       "chapter": 3,
       "description": "A gold-and-black Pfister Growler (GTA's Porsche) is on the 2nd floor of the parking garage in south Ocean Beach, near the back in the middle. You need the Key Cloner, but there's no red tracker. Registering costs about $35,000.\n\n🔒 Pro: a gold supercar at the top of a Washington Beach condo ramp.",
       "added": "2026-12-08"
+    },
+    {
+      "id": "pro64",
+      "title": "Wyman's classic car restorations (Ultimate)",
+      "region": "Port Gellhorn",
+      "chapter": 2,
+      "pro": true,
+      "category": "secret",
+      "added": "2026-12-11",
+      "teaser": "Rebuild 4 classic cars, then get a 5th one free",
+      "description": "Ultimate Edition owners: Wyman, the mechanic you meet in Port Gellhorn in Chapter 2, restores classic cars after the Thrillbillies mud race. Find rundown wrecks of the '67 Transgressor (Port Gellhorn), '70 Riata (the Keys), '64 Mamba GT (Kelly County and Moreau) and the Reynolds Kit Car (all over Leonida) and scan each one with the WAiNK app. Once every wreck of a model is scanned, pay Wyman (about $1,500) and he builds you a one-off version. One Kit Car wreck at Wild Hog Point needs the Cut-Off Tool. After the first four, he adds the Born Free Deviant: no tracker, and it sells for about $5,200.",
+      "x": 23,
+      "y": 31.5,
+      "ax": 18,
+      "ay": 40
+    },
+    {
+      "id": "pro65",
+      "title": "Dom's Charger: DriveShaft Gauntlet, free",
+      "region": "Mount Kalaga",
+      "chapter": 2,
+      "pro": true,
+      "category": "secret",
+      "added": "2026-12-11",
+      "teaser": "The Fast & Furious Charger, parked behind a house",
+      "description": "The DriveShaft Gauntlet, Rockstar's take on Dom Toretto's black Charger, sits behind a wooden house in Grayson, Lummox County, on the northwest coast. Head northeast from the Grayson town marker toward the railroad by San Malo Bay; the Grayson Pay 'n' Spray is right across the street. No Key Cloner needed, just get in and drive. You can take it any time, but to keep it, register it with Moses in Port Gellhorn after his Chapter 2 mission (your first registration with him is free).",
+      "x": 25,
+      "y": 21,
+      "ax": 22,
+      "ay": 18
+    },
+    {
+      "id": "pro66",
+      "title": "Monster Futo in a Port Gellhorn container",
+      "region": "Port Gellhorn",
+      "chapter": 3,
+      "pro": true,
+      "category": "secret",
+      "added": "2026-12-11",
+      "teaser": "A monster-truck Futo locked in a shipping container",
+      "description": "A one-of-a-kind Monster Futo is locked inside a SCOOP shipping container in Port Gellhorn. You need the Cut-Off Tool from the Chapter 3 mission \"Meet the Heders\": line up the gauge's pink zone on the container's front doors to cut the padlock. No tracker. It's a keeper, not a seller: registering costs about $4,750 but it only sells for about $300.",
+      "x": 21,
+      "y": 33.5,
+      "ax": 19.5,
+      "ay": 37
+    },
+    {
+      "id": "pro67",
+      "title": "Free Avarus chopper behind The Thirsty Wolf",
+      "region": "Vice City",
+      "pro": true,
+      "category": "secret",
+      "added": "2026-12-11",
+      "teaser": "A purple chopper, unlocked, with no tracker",
+      "description": "The LCC Monarch Avarus, a purple chopper, sits on a wooden pallet in an open shed behind The Thirsty Wolf, a biker hangout on SR-27 in north Bellville, Leonard County. It's unlocked, the alarm is off and there's no tracker, so ride it straight to Moses to register it.",
+      "x": 70.5,
+      "y": 71,
+      "ax": 68.5,
+      "ay": 42
+    },
+    {
+      "id": "e19",
+      "title": "Moses' Vamos: garage code 2727",
+      "region": "Mount Kalaga",
+      "chapter": 2,
+      "category": "secret",
+      "added": "2026-12-11",
+      "description": "One of Moses' Chapter 2 car jobs (Robberies > Moses Drop-Offs). The souped-up Declasse Vamos is in a standalone garage on Rockledge Road, east of Grayson in Lummox County. Enter 2727 on the keypad by the small side door, hit the wall button inside to raise the shutter and break into the car with a Slim Jim. Locals may chase you. Deliver it clean to Moses in Port Gellhorn for about $4,100–$4,200; damage cuts the pay.\n\n🔒 Pro: Dom's Charger is parked free just down the road in Grayson.",
+      "x": 28,
+      "y": 22.5,
+      "ax": 25,
+      "ay": 19.5
     }
   ],
   "checklists": [
