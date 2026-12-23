@@ -1520,7 +1520,7 @@
     },
     {
       "id": "pro68",
-      "title": "1010 Cheetah: five murals, code 1010",
+      "title": "1010 Cheetah (mural hunt)",
       "region": "Vice City",
       "chapter": 3,
       "pro": true,
@@ -1535,7 +1535,7 @@
     },
     {
       "id": "pro69",
-      "title": "Nancy's Crawler: tower code 6156",
+      "title": "Nancy's Crawler (tower code)",
       "region": "Mount Kalaga",
       "pro": true,
       "category": "secret",
@@ -1718,7 +1718,7 @@
         {
           "id": "h1",
           "title": "Claim the free pink Growler and garage",
-          "hint": "Only in Chapter 3. Laptop password: Muffins, Queen, 15.",
+          "hint": "Only in Chapter 3. The laptop needs a password.",
           "pinId": "pro31"
         },
         {
